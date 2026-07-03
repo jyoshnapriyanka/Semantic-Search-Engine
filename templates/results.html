@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Results</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<div class="container">
+<div class="card-box">
+
+<h2>Search Results</h2>
+
+{% for paper in results %}
+<div class="result-card">
+<h3>{{ paper.title }}</h3>
+
+<div class="meta">
+<strong>Authors:</strong> {{ paper.authors }} <br>
+<strong>Category:</strong> {{ paper.category }}
+</div>
+
+<p>{{ paper.summary }}</p>
+
+{% if paper.similarity_score %}
+<div class="score">
+Similarity Score: {{ "%.4f"|format(paper.similarity_score) }}
+</div>
+{% endif %}
+
+</div>
+{% endfor %}
+
+<div style="text-align:center;margin-top:20px;">
+<a href="/dashboard">Back to Search</a>
+</div>
+
+</div>
+</div>
+</body>
+</html>

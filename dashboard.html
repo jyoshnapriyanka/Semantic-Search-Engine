@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>Dashboard</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(to right, #264653, #2f5d62);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Card */
+.card-box {
+    background: #ffffff;
+    padding: 40px;
+    width: 500px;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+    text-align: center;
+    position: relative;
+}
+
+/* Logout */
+.logout {
+    position: absolute;
+    top: 15px;
+    right: 20px;
+}
+
+.logout a {
+    text-decoration: none;
+    color: #7b3f4a;
+    font-weight: bold;
+}
+
+/* Heading */
+h2 {
+    color: #264653;
+    margin-bottom: 30px;
+}
+
+/* Search bar */
+.search-bar {
+    display: flex;
+    gap: 10px;
+}
+
+.search-bar input {
+    flex: 1;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    outline: none;
+}
+
+.search-bar input:focus {
+    border-color: #7b3f4a;
+    box-shadow: 0 0 5px rgba(123,63,74,0.3);
+}
+
+.search-bar button {
+    padding: 12px 20px;
+    border: none;
+    border-radius: 8px;
+    background-color: #7b3f4a;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.search-bar button:hover {
+    background-color: #5c2f36;
+}
+</style>
+
+</head>
+<body>
+
+<div class="card-box">
+
+<div class="logout">
+<a href="/logout">Logout</a>
+</div>
+
+<h2> Academic Literature Search</h2>
+
+<form method="POST" class="search-bar">
+<input type="text" name="query" placeholder="Search research papers..." required>
+<button type="submit">Search</button>   
+>
+</form>
+
+</div>
+</div>
+</body>
+</html>
